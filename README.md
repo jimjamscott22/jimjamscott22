@@ -64,6 +64,16 @@
 
   ## Featured Projects
 
+  ### [MySoftwareDash](https://github.com/jimjamscott22/MySoftwareDash)  
+  **An interactive analytics dashboard for GitHub profiles**
+
+  A browser-based dashboard that uses the GitHub REST API to visualize any developer's repositories, languages, coding activity, and project health. Charts are hand-built in SVG with no external charting libraries, and it includes seven accessible color themes.
+
+  **Focus areas:**  
+  `TypeScript` `Data Visualization` `GitHub REST API` `SVG` `Accessibility`
+
+  ---
+
   ### LastSeen  
   **An open-source missing persons tracking database concept**
 
