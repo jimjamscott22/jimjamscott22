@@ -1,4 +1,4 @@
-- # Hi, I'm Jamie Scott 👋
+# Hi, I'm Jamie Scott 👋
 
   🎓 **BA in Information Science**  
   💻 Aspiring IT / Software / Data / Cybersecurity Professional  
