@@ -94,7 +94,7 @@
 
   ---
 
-  ### jamielab.me  
+  ### jamielab.org  
   **My personal tech portfolio and project hub**
 
   A personal website used to showcase my projects, technical notes, experiments, and learning journey. The site has a hacker-inspired visual style and acts as a central hub for my work.
@@ -152,7 +152,7 @@
 
   ## Connect With Me
 
-  🌐 Portfolio: [jamielab.me](https://jamielab.me)  
+  🌐 Portfolio: [jamielab.org](https://jamielab.org)  
   💼 LinkedIn: [Add your LinkedIn URL here]  
   📧 Email: [Add your professional email here]  
   🐙 GitHub: [github.com/jimjamscott22](https://github.com/jimjamscott22)
