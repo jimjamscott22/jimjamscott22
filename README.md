@@ -7,6 +7,12 @@
 
   ---
 
+<p align="center">
+  <img src="assets/terminal.gif"
+       alt="Animated terminal introducing Jamie Scott: BA in Information Science, interests, projects, and motto"
+       width="100%" />
+</p>
+
   ## About Me
 
   I recently graduated with a **Bachelor of Arts in Information Science** from SUNY Oswego, where I developed a strong foundation in technology, data, systems thinking, and information organization.
